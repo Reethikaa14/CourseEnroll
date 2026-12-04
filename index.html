@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CourseEnroll+ | Course Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <a class="brand" href="#">
+            <span class="brand-mark">C+</span>
+            <span>CourseEnroll<span class="plus">+</span></span>
+        </a>
+
+        <div class="topbar-right">
+            <span class="status">● REGISTRATION OPEN</span>
+            <div class="avatar">S</div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <div class="eyebrow">STUDENT PORTAL / COURSE REGISTRATION</div>
+
+            <h1>Make this semester<br><em>count.</em></h1>
+
+            <p>
+                Choose the classes that move you forward.
+                Your next semester starts with a good plan.
+            </p>
+
+            <div class="progress">
+                <span></span>
+                STEP 01 OF 01
+            </div>
+        </section>
+
+        <div class="registration-layout">
+
+            <form id="enrollmentForm">
+
+                <!-- STUDENT DETAILS -->
+                <section class="form-section">
+
+                    <div class="section-heading">
+                        <h2><span>01</span> Your details</h2>
+                        <p>Let's get the basics right.</p>
+                    </div>
+
+                    <div class="field-grid">
+
+                        <label class="field">
+                            Full name
+                            <input type="text" id="studentName"
+                                placeholder="Enter your name" required>
+                        </label>
+
+                        <label class="field">
+                            Student ID
+                            <input type="text" id="studentId"
+                                placeholder="Enter your ID" required>
+                        </label>
+
+                        <label class="field full">
+                            Email address
+                            <input type="email" id="email"
+                                placeholder="you@college.edu" required>
+                        </label>
+
+                    </div>
+                </section>
+
+                <!-- COURSE SELECTION -->
+                <section class="form-section">
+
+                    <div class="section-heading">
+                        <h2><span>02</span> Pick your courses</h2>
+                        <p>Select at least one subject.</p>
+                    </div>
+
+                    <div class="course-list" id="courseList">
+
+                        <label class="course-option">
+                            <input type="checkbox" name="course"
+                                value="Web Development" data-credits="3">
+                            <span class="custom-check"></span>
+                            <span class="course-icon coral">WD</span>
+                            <span class="course-info">
+                                <strong>Web Development</strong>
+                                <small>HTML, CSS & JavaScript</small>
+                            </span>
+                            <span class="course-credits">
+                                3 <small>credits</small>
+                            </span>
+                        </label>
+
+                        <label class="course-option">
+                            <input type="checkbox" name="course"
+                                value="Data Structures" data-credits="4">
+                            <span class="custom-check"></span>
+                            <span class="course-icon blue">DS</span>
+                            <span class="course-info">
+                                <strong>Data Structures</strong>
+                                <small>Logic, algorithms & problem solving</small>
+                            </span>
+                            <span class="course-credits">
+                                4 <small>credits</small>
+                            </span>
+                        </label>
+
+                        <label class="course-option">
+                            <input type="checkbox" name="course"
+                                value="Database Management" data-credits="3">
+                            <span class="custom-check"></span>
+                            <span class="course-icon yellow">DB</span>
+                            <span class="course-info">
+                                <strong>Database Management</strong>
+                                <small>SQL & relational databases</small>
+                            </span>
+                            <span class="course-credits">
+                                3 <small>credits</small>
+                            </span>
+                        </label>
+
+                        <label class="course-option">
+                            <input type="checkbox" name="course"
+                                value="UI / UX Design" data-credits="2">
+                            <span class="custom-check"></span>
+                            <span class="course-icon green">UX</span>
+                            <span class="course-info">
+                                <strong>UI / UX Design</strong>
+                                <small>Design thinking & prototyping</small>
+                            </span>
+                            <span class="course-credits">
+                                2 <small>credits</small>
+                            </span>
+                        </label>
+
+                        <label class="course-option">
+                            <input type="checkbox" name="course"
+                                value="Python Programming" data-credits="3">
+                            <span class="custom-check"></span>
+                            <span class="course-icon purple">PY</span>
+                            <span class="course-info">
+                                <strong>Python Programming</strong>
+                                <small>Programming fundamentals</small>
+                            </span>
+                            <span class="course-credits">
+                                3 <small>credits</small>
+                            </span>
+                        </label>
+
+                    </div>
+
+                    <p class="error" id="courseError"></p>
+
+                </section>
+
+                <!-- SCHEDULE -->
+                <section class="form-section">
+
+                    <div class="section-heading">
+                        <h2><span>03</span> Choose your schedule</h2>
+                        <p>Pick the time that works for you.</p>
+                    </div>
+
+                    <div class="field-grid">
+
+                        <label class="field">
+                            Preferred time slot
+                            <select id="schedule" required>
+                                <option value="">Select a time slot</option>
+                                <option>Morning (8:30 AM - 12:30 PM)</option>
+                                <option>Afternoon (1:00 PM - 5:00 PM)</option>
+                                <option>Flexible</option>
+                            </select>
+                        </label>
+
+                        <label class="field">
+                            Learning mode
+                            <select id="learningMode" required>
+                                <option value="">Select mode</option>
+                                <option>On campus</option>
+                                <option>Online</option>
+                                <option>Hybrid</option>
+                            </select>
+                        </label>
+
+                    </div>
+                </section>
+
+                <div class="form-footer">
+                    <p>✳ Your information is used only for registration.</p>
+
+                    <button type="submit" class="submit-button">
+                        Confirm Registration ↗
+                    </button>
+                </div>
+
+            </form>
+
+            <!-- SUMMARY CARD -->
+            <aside class="summary-card">
+
+                <div class="summary-top">
+                    <span>YOUR SEMESTER</span>
+                    <span>✳</span>
+                </div>
+
+                <h3>A plan that<br>works for you.</h3>
+
+                <p class="summary-desc">
+                    Your selected courses will appear here as you build
+                    your schedule.
+                </p>
+
+                <hr>
+
+                <div class="summary-stat">
+                    <div>
+                        <small>SELECTED COURSES</small>
+                        <strong id="courseCount">0</strong>
+                    </div>
+                    <span>↗</span>
+                </div>
+
+                <hr>
+
+                <div class="credit-total">
+                    <small>TOTAL CREDIT HOURS</small>
+
+                    <div>
+                        <strong id="creditTotal">0</strong>
+                        <span>/ 18 credits</span>
+                    </div>
+
+                    <div class="credit-track">
+                        <span id="creditBar"></span>
+                    </div>
+
+                    <small id="creditHint">
+                        Choose a course to get started.
+                    </small>
+                </div>
+
+                <div class="summary-note">
+                    ✦
+                    <p>
+                        <strong>Quick note</strong><br>
+                        Most students take between 12 and 18 credits
+                        per semester.
+                    </p>
+                </div>
+
+            </aside>
+
+        </div>
+
+        <!-- CONFIRMATION MESSAGE -->
+        <section class="success-panel" id="successPanel" hidden>
+
+            <div class="success-check">✓</div>
+
+            <div>
+                <small>REGISTRATION RECEIVED</small>
+
+                <h2>You're all set, <span id="confirmedName"></span>!</h2>
+
+                <p id="confirmationText"></p>
+
+                <button type="button" id="editButton">
+                    Back to registration ↗
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <span>© 2026 CourseEnroll+</span>
+        <span>Made for your next chapter ✳</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
